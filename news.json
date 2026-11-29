@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-11-28T21:43:39.321Z",
+ "updated_at": "2026-11-29T13:22:00.796Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2351914112,
+   "guid": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+   "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International Circuit, which is two more per stint than 2025’s limit for the 57-lap contest.",
+   "link": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T11:26:12.000Z"
+  },
+  {
+   "id": 3640502328,
+   "guid": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
+   "summary": "George Russell admits he needs to turn his Qatar Grand Prix pole position into victory to build momentum, after some “pretty rubbish” race performances at the end of this Formula 1 season. The Mercedes driver took his first pole since September’s Azerbaijan GP – a race he went on to win – and has acknowledged he must do the same in Qatar after a run of poor performances.",
+   "link": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T10:48:42.000Z"
+  },
+  {
+   "id": 433195690,
+   "guid": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "2026 F1 Qatar Grand Prix starting grid",
+   "summary": "1 George Russell(Mercedes) 2 Kimi Antonelli(Mercedes) 3 Lando Norris(McLaren) 4 Oscar",
+   "link": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T07:30:27.000Z"
+  },
+  {
+   "id": 3019437273,
+   "guid": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"A message to the paddock\" – McLaren’s theory on Mercedes' frightening pace in Qatar",
+   "summary": "Although it was already clear heading into the race weekend that the Lusail International Circuit would suit Mercedes, several Formula 1 rivals have still been impressed by the extent of its dominance. Kimi Antonelli completed a clean sweep of the free practice sessions, before George Russell took over in qualifying by securing pole position.",
+   "link": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T01:50:51.000Z"
+  },
+  {
+   "id": 3832331337,
+   "guid": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+   "summary": "Ferrari is chasing answers why its pace over the Qatar Grand Prix weekend has been so poor, effectively fighting Racing Bulls in the Formula 1 midfield. Charles Leclerc qualified seventh, a full second off polesitter George Russell in the dominant Mercedes, with Lewis Hamilton splitting the Racing Bulls cars of Arvid Lindblad and Liam Lawson in ninth.",
+   "link": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-28T21:54:18.000Z"
+  },
   {
    "id": 767435496,
    "guid": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -202,46 +242,6 @@
    "summary": "A week after Max Verstappen's victory in Las Vegas, a completely different challenge awaits this weekend. While the street circuit along the Strip was characterised by long straights interspersed with slow corners, the Lusail International Circuit is almost the exact opposite.",
    "link": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-11-27T20:13:38.000Z"
-  },
-  {
-   "id": 94473704,
-   "guid": "https://www.motorsport.com/f1/news/lando-norris-mercedes-at-a-different-level-in-qatar/10878432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lando Norris: Mercedes “at a different level” in Qatar",
-   "summary": "Both practice sessions on Friday at the Formula 1 Qatar Grand Prix ended with new world champion Kimi Antonelli and his Mercedes team-mate George Russell in a closely matched 1-2, but nobody else could match their blistering pace around this high-speed circuit.",
-   "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-at-a-different-level-in-qatar/10878432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-27T20:04:37.000Z"
-  },
-  {
-   "id": 2858514650,
-   "guid": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp2-report/10878345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 Qatar GP: Kimi Antonelli leads Mercedes charge in twice red-flagged FP2",
-   "summary": "Kimi Antonelli has swept Friday's running at F1's Qatar GP in Doha after topping a second practice session that was interrupted by two red flags. The cooler evening conditions for FP2 presented more relevant conditions ahead of Saturday's qualifying session around the same time, with the track temperatures around 10 degrees lower than the afternoon's sweltering FP1 session.",
-   "link": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp2-report/10878345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-27T18:20:21.000Z"
-  },
-  {
-   "id": 279229315,
-   "guid": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "FIA confirms F1 engine freeze and imposes testing restrictions ahead of V8 return",
-   "summary": "Formula 1 manufacturers will no longer be allowed to work on the current generation of power units from mid-2028, the FIA's single-seater director Nikolas Tombazis has revealed in an exclusive interview with Motorsport.com.",
-   "link": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-27T17:15:13.000Z"
-  },
-  {
-   "id": 2452892322,
-   "guid": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp1-report-10878251/10878251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 Qatar GP: Kimi Antonelli leads Mercedes 1-2 in tricky FP1",
-   "summary": "2026 Formula 1 world champion Kimi Antonelli has comfortably topped first free practice at the Qatar Grand Prix, holding off Mercedes team-mate George Russell as drivers grappled with the tricky Lusail circuit.",
-   "link": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp1-report-10878251/10878251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-27T14:40:58.000Z"
-  },
-  {
-   "id": 3406896124,
-   "guid": "https://www.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878146/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Carlos Sainz explains his intriguing DRS proposal for F1 2030",
-   "summary": "With F1 close to signing off on the overarching tenets of its 2030 return to V8 power units, some of its leading drivers have fleshed out ideas of how to make those into a compelling product. F1 is set to move to all-new turbo V8 engines in 2030, with a smaller electric unit of up to 200kW and sustainable fuel.",
-   "link": "https://www.motorsport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878146/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-27T11:47:59.000Z"
   }
  ]
 }
