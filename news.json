@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-11-29T21:45:02.308Z",
+ "updated_at": "2026-11-30T03:25:52.968Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1020879308,
+   "guid": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
+   "summary": "Surviving the modern Formula 1 calendar requires elite physical endurance, and that requirement extends beyond the drivers in the cockpit to those operating the pitwall. For 54-year-old Mercedes team principal Toto Wolff, managing the jet lag of a 24-race season involves heavy weightlifting and a surprisingly old-school approach to sports nutrition.",
+   "link": "https://www.motorsport.com/f1/news/mercedes-boss-toto-wolff-reveals-his-heavy-lifting-routine-and-zero-supplement-diet/10874994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T23:31:08.000Z"
+  },
+  {
+   "id": 3695166812,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
+   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-11-29T22:10:28.000Z"
+  },
   {
    "id": 3290394500,
    "guid": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -226,22 +242,6 @@
    "summary": "World champion Kimi Antonelli says Mercedes going against his wishes in Qatar Grand Prix qualifying \"definitely had an impact\" as he was defeated by Formula 1 team-mate George Russell. Russell took his sixth pole of the season in Doha, making the difference with team-mate Antonelli in Lusail's second sector as he crossed the line with a 0.128s advantage.",
    "link": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-11-28T20:18:44.000Z"
-  },
-  {
-   "id": 358391696,
-   "guid": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen writes off Mercedes threat after rough Qatar qualifying",
-   "summary": "Max Verstappen has owned the Losail International Circuit since Formula 1 returned to Qatar in 2023, stringing together three consecutive victories at the desert venue. Yet heading into Sunday night’s 2026 Qatar Grand Prix, the four-time World Champion sounds more prepared for damage limitation than a fourth straight trophy.",
-   "link": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-28T20:18:12.000Z"
-  },
-  {
-   "id": 3373031566,
-   "guid": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull's Isack Hadjar explains cockpit bouncing during Qatar F1 qualifying",
-   "summary": "Red Bull Formula 1 driver Isack Hadjar has admitted he was bouncing around in the cockpit like a karting driver during qualifying for the Qatar Grand Prix, in an attempt to find more speed on the straights. Bouncing back and forth in the seat is a trick many drivers pick up in karting, where it is used to try to squeeze a little extra speed out of the kart.",
-   "link": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-11-28T20:00:43.000Z"
   }
  ]
 }
