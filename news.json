@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-04T16:58:46.337Z",
+ "updated_at": "2026-12-05T00:56:09.257Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2912028260,
+   "guid": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
+   "summary": "Six days after dominating under the Losail floodlights, Mercedes ran straight into a wall at Yas Marina. In Friday evening’s second practice for the 2026 Abu Dhabi Grand Prix, Lando Norris set the benchmark at 1m25.178s for McLaren, edging Red Bull’s Max Verstappen by 0.141 seconds.",
+   "link": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-04T22:53:16.000Z"
+  },
+  {
+   "id": 1226274821,
+   "guid": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
+   "summary": "Formula 1’s drivers already had their traditional end-of-season dinner in Abu Dhabi on Thursday night, leaving the paddock’s team principals wondering when they get their turn - and making it clear who should reach for his wallet.",
+   "link": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-04T22:02:50.000Z"
+  },
+  {
+   "id": 962463303,
+   "guid": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
+   "summary": "It was the biggest question in the Formula 1 paddock in Qatar on Sunday evening: how much of Mercedes’ dominant display in Lusail was track-specific, and how much suggests that the Silver Arrows have genuinely unlocked something with their recent upgrades? After the race, nobody really knew the answer to those questions, not even Mercedes team principal Toto Wolff.",
+   "link": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-04T18:59:20.000Z"
+  },
   {
    "id": 3774945599,
    "guid": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -218,30 +242,6 @@
    "summary": "Seven-time Formula 1 champion Lewis Hamilton says he does not remember the Mercedes damage bill that Nico Rosberg claims cost him $360,000 after their infamous 2016 Spanish Grand Prix crash.",
    "link": "https://www.motorsport.com/f1/news/lewis-hamilton-responds-to-nico-rosberg-360000-mercedes-bill-claim/10880069/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-03T11:31:45.000Z"
-  },
-  {
-   "id": 3888337941,
-   "guid": "https://www.motorsport.com/f1/news/brundle-says-toto-wolff-still-bears-the-scars-after-halting-mercedes-early-qatar-gp-fight/10879661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Martin Brundle: Toto Wolff \"still bears the scars\" after halting Mercedes early Qatar GP fight",
-   "summary": "Martin Brundle believes Toto Wolff’s rapid intervention during Sunday’s 2026 Qatar Grand Prix had less to do with Kimi Antonelli and George Russell - and everything to do with painful Mercedes history.",
-   "link": "https://www.motorsport.com/f1/news/brundle-says-toto-wolff-still-bears-the-scars-after-halting-mercedes-early-qatar-gp-fight/10879661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T11:09:11.000Z"
-  },
-  {
-   "id": 1562549475,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen and Kelly Piquet announce second child together ahead of F1 Abu Dhabi GP",
-   "summary": "Four-time Formula 1 champion Max Verstappen and his partner Kelly Piquet have announced they are expecting their second child together. The couple shared the news in a joint Instagram post on Thursday, showing them on a beach with Piquet holding their daughter Lily. \"Same place, two years later, and another little one on the way,\" the caption read.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T10:59:44.000Z"
-  },
-  {
-   "id": 132703997,
-   "guid": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-360000-email-bill-for-2016-barcelona-crash-and-the-only-time-toto-wolff-lost-h/10879864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Nico Rosberg recalls \"super painful\" $360,000 2016 crash bill and Toto Wolff's furious reaction",
-   "summary": "Ten years later, the ghosts of Barcelona 2016 still haunt Mercedes’ pitwall.",
-   "link": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-360000-email-bill-for-2016-barcelona-crash-and-the-only-time-toto-wolff-lost-h/10879864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T10:19:09.000Z"
   }
  ]
 }
