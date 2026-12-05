@@ -1,8 +1,136 @@
 {
- "updated_at": "2026-12-05T10:40:02.231Z",
+ "updated_at": "2026-12-05T20:27:25.953Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3555304550,
+   "guid": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
+   "summary": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval. The car, named FORM1DABUL, is built around a 1986 March 87P chassis. The March 87P started life as a Formula 3000 design and became the first car Leyton House raced in F1, in 1987.",
+   "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T18:35:02.000Z"
+  },
+  {
+   "id": 1412535220,
+   "guid": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
+   "summary": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht. Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.",
+   "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T18:00:04.000Z"
+  },
+  {
+   "id": 488487691,
+   "guid": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
+   "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship.",
+   "link": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T17:57:25.000Z"
+  },
+  {
+   "id": 1210339522,
+   "guid": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+   "summary": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was on his first timed lap in Q2 at the Yas Marina circuit when he was ordered to stop his car on track due to a suspected hydraulics leak, forcing him out of qualifying on the spot.",
+   "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T17:11:35.000Z"
+  },
+  {
+   "id": 1569891935,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+   "summary": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured. However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T17:03:08.000Z"
+  },
+  {
+   "id": 3838968104,
+   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
+   "summary": "Charles Leclerc is heading into Formula 1’s 2026 season finale with his expectations firmly on the floor. While Red Bull’s Isack Hadjar stunned Yas Marina to claim his maiden pole in 1m23.956s, Leclerc could only manage eighth on Saturday (1m24.390s) - 0.434 seconds off the front and 0.165s adrift of Ferrari team-mate Lewis Hamilton in sixth.",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:45:04.000Z"
+  },
+  {
+   "id": 1546881298,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
+   "summary": "Lewis Hamilton walked away from Saturday’s Abu Dhabi Grand Prix qualifying frustrated by his grid slot, yet genuinely thrilled by the name atop the timing screen.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:33:04.000Z"
+  },
+  {
+   "id": 4020943734,
+   "guid": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
+   "summary": "Mercedes Formula 1 driver George Russell has revealed that he has a speech to write this winter for Williams's Alex Albon's wedding. Russell revealed in a video posted by F1 during the Abu Dhabi Grand Prix weekend that he will be travelling to Thailand for Albon's wedding, and that he expects to be giving a speech. \"I'm going to Thailand to see Alex getting married,\" Russell said.",
+   "link": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:30:02.000Z"
+  },
+  {
+   "id": 2140624304,
+   "guid": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues",
+   "summary": "For the first time since the 2023 Miami Grand Prix, Max Verstappen's team-mate has managed to take pole position in Formula 1. Back then it was Sergio Perez – although the race that followed broke the Mexican’s momentum – and in Abu Dhabi it was Isack Hadjar's turn.",
+   "link": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:26:34.000Z"
+  },
+  {
+   "id": 1118972628,
+   "guid": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"They got rid of the old guy\" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole",
+   "summary": "Ferrari driver Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\".",
+   "link": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:18:45.000Z"
+  },
+  {
+   "id": 3864645838,
+   "guid": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole",
+   "summary": "Max Verstappen will launch from the second row for Sunday’s 2026 Abu Dhabi Grand Prix, yet the four-time world champion left Yas Marina qualifying searching for answers. While Red Bull team-mate Isack Hadjar topped every segment to seal his maiden Formula 1 pole on 1m23.956s, Verstappen had to settle for fourth - 0.208 seconds off pole and just 0.004s shy of third-placed George Russell.",
+   "link": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T16:06:27.000Z"
+  },
+  {
+   "id": 1669064368,
+   "guid": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Laurent Mekies explains why Isack Hadjar found grip that Max Verstappen couldn’t in Abu Dhabi",
+   "summary": "Isack Hadjar saved his finest Saturday of 2026 for Formula 1’s season finale. Sweeping Q1, Q2, and Q3 at Yas Marina, the 22-year-old Frenchman clocked a 1m23.956s to clinch his maiden F1 pole position ahead of Mercedes duo Kimi Antonelli (+0.117 seconds) and George Russell (+0.204s).",
+   "link": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T15:53:26.000Z"
+  },
+  {
+   "id": 3655958498,
+   "guid": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
+   "summary": "Read Also: Formula 1F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole Formula 1F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP 1 Isack Hadjar(Red Bull) 2 Kimi",
+   "link": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T15:26:57.000Z"
+  },
+  {
+   "id": 295943060,
+   "guid": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
+   "summary": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based exclusively on qualifying results so that grid penalties don't alter the statistics. When a driver can't put in a representative lap time due to a technical issue or an incident, this will be mentioned in the table.",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T15:17:53.000Z"
+  },
+  {
+   "id": 532521348,
+   "guid": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 Abu Dhabi GP: Isack Hadjar takes stunning maiden pole",
+   "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at Abu Dhabi's season finale.",
+   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T15:15:45.000Z"
+  },
+  {
+   "id": 4213942364,
+   "guid": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
+   "summary": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit. The McLaren driver lapped more than a tenth and a half faster than George Russell in Free Practice 3, while Max Verstappen struggled primarily with understeer in fourth place.",
+   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T11:41:59.000Z"
+  },
   {
    "id": 1785031743,
    "guid": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -14,7 +142,7 @@
   {
    "id": 1197302018,
    "guid": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Ferrari's boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc",
+   "title": "Ferrari boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc",
    "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi.",
    "link": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-05T09:04:07.000Z"
@@ -114,134 +242,6 @@
    "summary": "Mercedes-AMG had already clinched both 2026 Formula 1 world titles weeks ago, but the Silver Arrows saved their wildest victory lap for the Yas Marina pitstraight.",
    "link": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-04T11:35:41.000Z"
-  },
-  {
-   "id": 437058126,
-   "guid": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Mercedes waited until Abu Dhabi to test prototype Macarena wing",
-   "summary": "Mercedes conquered both 2026 Formula 1 world championships without once joining the paddock’s splashiest aerodynamic craze. At Friday’s opening practice for the season-ending Abu Dhabi Grand Prix, however, the Silver Arrows finally rolled out their own \"Macarena wing\" - and technical director James Allison made no secret of why Brackley waited until December.",
-   "link": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-04T10:44:59.000Z"
-  },
-  {
-   "id": 2256890656,
-   "guid": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres",
-   "summary": "Max Verstappen topped Free Practice 1 for Formula 1’s Abu Dhabi Grand Prix by more than two tenths over Charles Leclerc and Lewis Hamilton, despite voicing dissatisfaction over team radio. A week after tackling the succession of high-speed corners at Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit.",
-   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-04T10:39:52.000Z"
-  },
-  {
-   "id": 2215272121,
-   "guid": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell picks up F1 drivers' dinner bill after Max Verstappen's \"order the whole menu\" joke",
-   "summary": "Four-time Formula 1 champion Max Verstappen joked he would \"order the whole menu\" at the annual drivers' dinner ahead of the Abu Dhabi Grand Prix when Kimi Antonelli shared that he expected to pick up the bill. The question of who would pay the bill came up in Thursday's FIA press conference.",
-   "link": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-04T10:03:05.000Z"
-  },
-  {
-   "id": 4075920873,
-   "guid": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout",
-   "summary": "Before Mercedes turned Formula 1’s turbo-hybrid era into a private two-man duel, Nico Rosberg and Lewis Hamilton were teenage karting best friends who holidayed together and shared hotel rooms for two straight years. Even their first season as Silver Arrows team-mates in 2013 stayed smooth - until the championship trophy suddenly came within reach.",
-   "link": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-04T09:34:19.000Z"
-  },
-  {
-   "id": 282606746,
-   "guid": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell tests his fiancée's patience with Abu Dhabi \"impulse purchase\"",
-   "summary": "George Russell has described 2026 as a torrid season, and he arrives at Yas Marina third in the drivers' championship while Mercedes team-mate Kimi Antonelli celebrates the title. \"I never really had a season like this in my whole 20-year career of driving,\" he said this week.",
-   "link": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-04T09:09:47.000Z"
-  },
-  {
-   "id": 3081966189,
-   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
-   "summary": "Ferrari Formula 1 driver Charles Leclerc says he is \"happy\" for his own requests to Ferrari to stay private, after his team-mate Lewis Hamilton revealed he had handed the Maranello outfit a plan on how to handle intra-team battles.",
-   "link": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T15:16:41.000Z"
-  },
-  {
-   "id": 3628314383,
-   "guid": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
-   "summary": "George Russell has opened up about his incredibly disappointing 2026 Formula 1 campaign that left him ‘bottom of the cycle’ after losing the title to team-mate Kimi Antonelli. The Briton headed into this year as the championship favourite given his Mercedes team was expected to master the new regulations, but Antonelli was the one to instead profit from such.",
-   "link": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T15:07:28.000Z"
-  },
-  {
-   "id": 2818607032,
-   "guid": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
-   "summary": "Following the example of Max Verstappen, who will add the Daytona 24 Hours to his programme in January after competing in the Nürburgring 24 Hours earlier this year, several Formula 1 drivers have expressed their ambition to broaden their horizons by competing in endurance racing as well. One of them is F1's newly crowned world champion Kimi Antonelli.",
-   "link": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T14:07:30.000Z"
-  },
-  {
-   "id": 4275102153,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
-   "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T13:27:11.000Z"
-  },
-  {
-   "id": 3897724534,
-   "guid": "https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Nico Rosberg: Ferrari needs Mercedes-style driver rules after \"entertaining\" intra-team battles",
-   "summary": "2016 Formula 1 champion Nico Rosberg knows better than anyone how fast two elite team-mates can turn an F1 garage into a pressure cooker, which is why he cannot stop laughing at Ferrari in 2026. Speaking on a bonus Sky Sports F1 Show podcast, the former Mercedes driver took aim at Maranello’s handling of Lewis Hamilton and Charles Leclerc.",
-   "link": "https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T13:24:29.000Z"
-  },
-  {
-   "id": 1416987065,
-   "guid": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
-   "summary": "Williams Formula 1 driver Alex Albon has revealed he was close to racing in the Daytona 24 Hours, and says he would still love to try endurance racing. Following the news that four-time F1 champion Max Verstappen will enter the endurance race in January, Albon was asked whether he had any desire to follow in the Dutchman's footsteps during the FIA press conference in Abu Dhabi.",
-   "link": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T13:08:41.000Z"
-  },
-  {
-   "id": 253473587,
-   "guid": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
-   "summary": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1.",
-   "link": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T12:59:15.000Z"
-  },
-  {
-   "id": 1466014362,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen confirms final F1 race with Gianpiero Lambiase: \"But our friendship will remain\"",
-   "summary": "Although Red Bull is still in talks with McLaren over the exact date of the move and the associated period of gardening leave, Max Verstappen confirmed during Thursday's press conference that the Abu Dhabi Grand Prix will be his final Formula 1 race working with Gianpiero Lambiase as his race engineer.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T12:36:27.000Z"
-  },
-  {
-   "id": 1064612471,
-   "guid": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Alex Albon shares first details of wedding to Lily Muni He",
-   "summary": "Williams Formula 1 driver Alex Albon has given the first details of his wedding to professional golfer Lily Muni He, saying it was a quiet ceremony with \"just the two of us\". Albon and the LPGA Tour player shared a joint Instagram post on Tuesday with the caption \"Lifetime contract signed\".",
-   "link": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T12:24:51.000Z"
-  },
-  {
-   "id": 3085862630,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton reveals he gave Ferrari a \"plan\" on how to manage his battles with Charles Leclerc",
-   "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a lack of team orders, as both drivers are given equal treatment.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T12:15:19.000Z"
-  },
-  {
-   "id": 2269902200,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen responds to Dale Earnhardt Jr's Daytona praise: \"I just want to have fun\"",
-   "summary": "Max Verstappen has responded to Dale Earnhardt Jr's reaction to his entry into the Rolex 24 at Daytona after the NASCAR legend called his entry the biggest thing to happen to the race since his father competed in 2001. The four-time Formula 1 champion will make his Rolex 24 debut in January in a Mercedes-AMG GT3 in the GTD Pro class, alongside Jules Gounon and Daniel Juncadella.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T12:06:19.000Z"
   }
  ]
 }
