@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-05T00:56:09.257Z",
+ "updated_at": "2026-12-05T10:40:02.231Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1785031743,
+   "guid": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
+   "summary": "Tech multi-billionaire Elon Musk has branded Lewis Hamilton \"the hypocrite\" after the seven-time Formula 1 champion criticised the gap between the world's richest people and children going hungry.",
+   "link": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T09:31:44.000Z"
+  },
+  {
+   "id": 1197302018,
+   "guid": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Ferrari's boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc",
+   "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi.",
+   "link": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T09:04:07.000Z"
+  },
+  {
+   "id": 1546188049,
+   "guid": "https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+   "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6.",
+   "link": "https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-05T08:11:51.000Z"
+  },
   {
    "id": 2912028260,
    "guid": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -218,30 +242,6 @@
    "summary": "Max Verstappen has responded to Dale Earnhardt Jr's reaction to his entry into the Rolex 24 at Daytona after the NASCAR legend called his entry the biggest thing to happen to the race since his father competed in 2001. The four-time Formula 1 champion will make his Rolex 24 debut in January in a Mercedes-AMG GT3 in the GTD Pro class, alongside Jules Gounon and Daniel Juncadella.",
    "link": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-03T12:06:19.000Z"
-  },
-  {
-   "id": 2255927901,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
-   "summary": "Four-time Formula 1 champion Max Verstappen has admitted he will \"for sure\" miss his Red Bull race engineer Gianpiero Lambiase, as the pair prepare for their final race working together at the Abu Dhabi Grand Prix. Lambiase, affectionately known as GP, has engineered the Dutchman since he was promoted to Red Bull in 2016.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T11:56:05.000Z"
-  },
-  {
-   "id": 2813440383,
-   "guid": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Cadillac: Toto Wolff speculation on potential sale is \"unnecessary noise\"",
-   "summary": "Cadillac team boss Marcin Budkowski says Mercedes F1 chief Toto Wolff's criticism of his team's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be considering a sale of at least part of its stake in the squad, amid a legal probe in the US into owner Mark Walter's business dealings.",
-   "link": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T11:55:21.000Z"
-  },
-  {
-   "id": 1111932500,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-responds-to-nico-rosberg-360000-mercedes-bill-claim/10880069/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton responds to Nico Rosberg $360,000 Mercedes bill claim",
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton says he does not remember the Mercedes damage bill that Nico Rosberg claims cost him $360,000 after their infamous 2016 Spanish Grand Prix crash.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-responds-to-nico-rosberg-360000-mercedes-bill-claim/10880069/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-03T11:31:45.000Z"
   }
  ]
 }
