@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-06T21:52:13.148Z",
+ "updated_at": "2026-12-07T03:28:42.948Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2698214654,
+   "guid": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+   "summary": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.",
+   "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-06T23:53:18.000Z"
+  },
   {
    "id": 4120923594,
    "guid": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "Ferrari driver Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\".",
    "link": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-05T16:18:45.000Z"
-  },
-  {
-   "id": 3864645838,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole",
-   "summary": "Max Verstappen will launch from the second row for Sunday’s 2026 Abu Dhabi Grand Prix, yet the four-time world champion left Yas Marina qualifying searching for answers. While Red Bull team-mate Isack Hadjar topped every segment to seal his maiden Formula 1 pole on 1m23.956s, Verstappen had to settle for fourth - 0.208 seconds off pole and just 0.004s shy of third-placed George Russell.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:06:27.000Z"
   }
  ]
 }
