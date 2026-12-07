@@ -1,8 +1,88 @@
 {
- "updated_at": "2026-12-07T03:28:42.948Z",
+ "updated_at": "2026-12-07T15:16:57.235Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3555428745,
+   "guid": "https://www.motorsport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881234/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
+   "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender come 2030. The German marque made its F1 debut this year and although it finished a respectable eighth with 29 points, its factory power unit was a clear sign of weakness.",
+   "link": "https://www.motorsport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881234/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T15:00:34.000Z"
+  },
+  {
+   "id": 3522228637,
+   "guid": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
+   "summary": "For Lewis Hamilton, Ferrari's team tactics at the Abu Dhabi Grand Prix where he ultimately came out on top to finish 1.2 seconds ahead of Charles Leclerc in sixth, were \"a good experiment from the team's perspective\". Leclerc also insisted after the race that the position swaps between the two drivers were \"nothing special\". But the team radio told a rather different story.",
+   "link": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T14:31:19.000Z"
+  },
+  {
+   "id": 2941374015,
+   "guid": "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Nico Rosberg on George Russell’s “rock bottom” 2026 and what he needs to bounce back",
+   "summary": "When George Russell won March’s Australian Grand Prix from pole to lead a Mercedes 1–2 in Melbourne, he looked ready to rule Formula 1’s new era. Eight months later, he finished third in the championship, 148 points behind title winner Kimi Antonelli - and 2016 champion Nico Rosberg refuses to blame bad luck alone.",
+   "link": "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T14:30:57.000Z"
+  },
+  {
+   "id": 856701919,
+   "guid": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
+   "summary": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\".",
+   "link": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T12:22:00.000Z"
+  },
+  {
+   "id": 3894153359,
+   "guid": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+   "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer.",
+   "link": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T11:31:35.000Z"
+  },
+  {
+   "id": 4236812717,
+   "guid": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test",
+   "summary": "Williams driver Carlos Sainz say he was surprised to learn to so many of Williams' midfield rivals are sitting out Tuesday's Pirelli tyre test in Abu Dhabi. As is customary, F1's 11 teams are running two cars on Tuesday at the Yas Marina Circuit.",
+   "link": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T11:01:06.000Z"
+  },
+  {
+   "id": 4008058253,
+   "guid": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\"",
+   "summary": "Red Bull Formula 1 driver Max Verstappen was praised by fans after his reaction to winning Sunday's Abu Dhabi Grand Prix. Verstappen was visibly emotional after passing Oscar Piastri on the penultimate lap to win the season finale, his last race with race engineer Gianpiero Lambiase, in a week when he also lost his uncle, Johan.",
+   "link": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T10:53:02.000Z"
+  },
+  {
+   "id": 1577891713,
+   "guid": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
+   "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract.",
+   "link": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T10:05:45.000Z"
+  },
+  {
+   "id": 1419669363,
+   "guid": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Who slept worst last night: Lawrence Stroll",
+   "summary": "2026 was the sixth season for the modern-day Aston Martin Formula 1 team – and, with just seven championship points, all scored by Fernando Alonso, its least successful yet.",
+   "link": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T09:45:08.000Z"
+  },
+  {
+   "id": 614963150,
+   "guid": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Who slept best last night: Gianpiero Lambiase",
+   "summary": "\"What a beautiful fairytale mate,\" GP said moments after Max Verstappen crossed the finish line in Abu Dhabi. His voice broke a little as he continued. \"You have just summed up the last 11 years. Thank you very much my friend.\" Maybe it was another glitch in Red Bull's radio system. Maybe he just had a lump in his throat.",
+   "link": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-07T09:36:54.000Z"
+  },
   {
    "id": 2698214654,
    "guid": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -162,86 +242,6 @@
    "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win. Fighting through the field in Abu Dhabi, however, is no easy task.",
    "link": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-06T08:19:26.000Z"
-  },
-  {
-   "id": 3555304550,
-   "guid": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
-   "summary": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval. The car, named FORM1DABUL, is built around a 1986 March 87P chassis. The March 87P started life as a Formula 3000 design and became the first car Leyton House raced in F1, in 1987.",
-   "link": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T18:35:02.000Z"
-  },
-  {
-   "id": 1412535220,
-   "guid": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-   "summary": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht. Six private charter yachts have taken up berths for this weekend's Formula 1 season finale at the Yas Marina Circuit.",
-   "link": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T18:00:04.000Z"
-  },
-  {
-   "id": 488487691,
-   "guid": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
-   "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship.",
-   "link": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T17:57:25.000Z"
-  },
-  {
-   "id": 1210339522,
-   "guid": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
-   "summary": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was on his first timed lap in Q2 at the Yas Marina circuit when he was ordered to stop his car on track due to a suspected hydraulics leak, forcing him out of qualifying on the spot.",
-   "link": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T17:11:35.000Z"
-  },
-  {
-   "id": 1569891935,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
-   "summary": "Ferrari has little left to fight for during the final weekend of this Formula 1 season, with second place in the constructors’ championship already secured. However, the Scuderia largely looked like the fourth-fastest team during free practice at Yas Marina Circuit.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T17:03:08.000Z"
-  },
-  {
-   "id": 3838968104,
-   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
-   "summary": "Charles Leclerc is heading into Formula 1’s 2026 season finale with his expectations firmly on the floor. While Red Bull’s Isack Hadjar stunned Yas Marina to claim his maiden pole in 1m23.956s, Leclerc could only manage eighth on Saturday (1m24.390s) - 0.434 seconds off the front and 0.165s adrift of Ferrari team-mate Lewis Hamilton in sixth.",
-   "link": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:45:04.000Z"
-  },
-  {
-   "id": 1546881298,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
-   "summary": "Lewis Hamilton walked away from Saturday’s Abu Dhabi Grand Prix qualifying frustrated by his grid slot, yet genuinely thrilled by the name atop the timing screen.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:33:04.000Z"
-  },
-  {
-   "id": 4020943734,
-   "guid": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
-   "summary": "Mercedes Formula 1 driver George Russell has revealed that he has a speech to write this winter for Williams's Alex Albon's wedding. Russell revealed in a video posted by F1 during the Abu Dhabi Grand Prix weekend that he will be travelling to Thailand for Albon's wedding, and that he expects to be giving a speech. \"I'm going to Thailand to see Alex getting married,\" Russell said.",
-   "link": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:30:02.000Z"
-  },
-  {
-   "id": 2140624304,
-   "guid": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues",
-   "summary": "For the first time since the 2023 Miami Grand Prix, Max Verstappen's team-mate has managed to take pole position in Formula 1. Back then it was Sergio Perez – although the race that followed broke the Mexican’s momentum – and in Abu Dhabi it was Isack Hadjar's turn.",
-   "link": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:26:34.000Z"
-  },
-  {
-   "id": 1118972628,
-   "guid": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"They got rid of the old guy\" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole",
-   "summary": "Ferrari driver Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\".",
-   "link": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-05T16:18:45.000Z"
   }
  ]
 }
