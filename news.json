@@ -1,8 +1,64 @@
 {
- "updated_at": "2026-12-08T05:00:02.397Z",
+ "updated_at": "2026-12-08T18:20:04.929Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3955194889,
+   "guid": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Liam Lawson to drive in 2027 Race of Champions",
+   "summary": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in January.",
+   "link": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T18:06:16.000Z"
+  },
+  {
+   "id": 3890709973,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+   "summary": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1 season finale at Abu Dhabi. The seven-time F1 champion took to his Instagram Stories on Tuesday to fire back at the tech billionaire.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T16:54:32.000Z"
+  },
+  {
+   "id": 165221402,
+   "guid": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
+   "summary": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime. The latest episode in their ongoing feud, repeatedly played out through the media, came last weekend following Isack Hadjar's pole position at the Formula 1 season finale in Abu Dhabi.",
+   "link": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T16:45:57.000Z"
+  },
+  {
+   "id": 3449638323,
+   "guid": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
+   "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti.",
+   "link": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T14:31:00.000Z"
+  },
+  {
+   "id": 1124570809,
+   "guid": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 to hold 2027 season launch event in Milan",
+   "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025.",
+   "link": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T12:57:32.000Z"
+  },
+  {
+   "id": 260553701,
+   "guid": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "McLaren overhauls F1 junior programme for 2027, pivots away from F2",
+   "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years.",
+   "link": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T11:21:08.000Z"
+  },
+  {
+   "id": 672603419,
+   "guid": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari focused on its chassis too much in F1 2026, Fred Vasseur admits",
+   "summary": "The end of the Formula 1 season is the time to take stock. Ferrari team principal Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track.",
+   "link": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-08T09:42:35.000Z"
+  },
   {
    "id": 1439997576,
    "guid": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -186,62 +242,6 @@
    "summary": "Reality television star and Lewis Hamilton's partner Kim Kardashian had the privilege of sitting in the seven-time Formula 1 champion's Ferrari ahead of the season-ending Abu Dhabi Grand Prix.",
    "link": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-06T16:30:04.000Z"
-  },
-  {
-   "id": 3218955340,
-   "guid": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
-   "summary": "Sergio Perez has been praised by Formula 1 fans after onboard footage appeared to show him checking on a dizzy George Russell in parc ferme following the Abu Dhabi Grand Prix. When the pair were briefly shown together at the post-race weigh-in, Perez had a serious look on his face, and many viewers assumed the two had fallen out during the race.",
-   "link": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T16:21:37.000Z"
-  },
-  {
-   "id": 2659611171,
-   "guid": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Andrea Stella defends McLaren's Oscar Piastri pit timing in Abu Dhabi: \"Nailed it\"",
-   "summary": "Oscar Piastri came within two laps of ending a winless 2026 Formula 1 campaign on the top step at Yas Marina. With Piastri starting fifth - and team-mate Lando Norris back in seventh - McLaren flipped Sunday’s Abu Dhabi Grand Prix on its head with an aggressive one-stop strategy, only for Max Verstappen to snatch victory on the penultimate lap and beat Piastri by 1.672 seconds.",
-   "link": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T15:52:14.000Z"
-  },
-  {
-   "id": 4141684741,
-   "guid": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lando Norris investigation threatens McLaren's P3 in F1 constructors' championship",
-   "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix.",
-   "link": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T15:03:52.000Z"
-  },
-  {
-   "id": 566838053,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen dedicates emotional Abu Dhabi win to late uncle: \"I promised my family\"",
-   "summary": "Four-time Formula 1 champion Max Verstappen dedicated his Abu Dhabi Grand Prix victory to his late uncle, revealing he had promised his family he would win for him. The Red Bull driver, who started the race at the Yas Marina Circuit from fourth on the grid, snatched the lead from Oscar Piastri with a bold move into Turn 9 on the penultimate lap.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T14:59:24.000Z"
-  },
-  {
-   "id": 3592219349,
-   "guid": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Five quick takeaways from spectacular Abu Dhabi GP",
-   "summary": "Max Verstappen sends a message to his rivals ahead of F1 2027 Max Verstappen has been in unbelievable form over the second half of the 2026 Formula 1 season – and put in his best performance of the lot in the Abu Dhabi finale.",
-   "link": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T14:49:01.000Z"
-  },
-  {
-   "id": 885856838,
-   "guid": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory",
-   "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim victory in Formula 1 2026’s season finale in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship.",
-   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T14:45:01.000Z"
-  },
-  {
-   "id": 1774129101,
-   "guid": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
-   "summary": "Most F1 drivers are used to signing caps, programmes and the odd model car. Oliver Bearman was asked to sign a watch that cost more than most houses. A clip posted on Instagram by the account tothnotes shows the Haas driver, in a cream T-shirt, marker pen in hand, signing a white-cased Richard Mille held out by a guest aboard a yacht during the Abu Dhabi Grand Prix weekend.",
-   "link": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T14:09:14.000Z"
   }
  ]
 }
