@@ -1,8 +1,64 @@
 {
- "updated_at": "2026-12-09T04:46:16.443Z",
+ "updated_at": "2026-12-09T20:53:13.991Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 411434950,
+   "guid": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "FIA sets date for McLaren's right of review on Lando Norris F1 Abu Dhabi GP penalty",
+   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell.",
+   "link": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T17:24:05.000Z"
+  },
+  {
+   "id": 556646202,
+   "guid": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "What gives Fernando Alonso cause for optimism in 2027?",
+   "summary": "When Fernando Alonso stepped out of his AMR26 at the end of Formula 1's Abu Dhabi Grand Prix, having finished 16th, he showed no signs of relief or pleasure at actually seeing the chequered flag. This was only the sixth time this season both Aston Martins have finished a grand prix, while Alonso has retired from eight rounds.",
+   "link": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T16:44:09.000Z"
+  },
+  {
+   "id": 82300561,
+   "guid": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen unveils Rolex 24 at Daytona livery",
+   "summary": "Max Verstappen has unveiled the livery that will don his Mercedes-AMG GT3 for the 2027 Rolex 24 at Daytona. It comes a week after the four-time Formula 1 world champion announced his entry for the IMSA SportsCar Championship season opener on 28-31 January.",
+   "link": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T16:18:21.000Z"
+  },
+  {
+   "id": 195352065,
+   "guid": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
+   "summary": "George Russell reckons his progress in the final five races of a very poor 2026 Formula 1 season has been masked by the pecking order ‘closing up’. The Mercedes driver finished third in the 2026 standings and a damning 148 points behind his championship-winning team-mate Kimi Antonelli, with Red Bull’s Max Verstappen in second.",
+   "link": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T13:36:52.000Z"
+  },
+  {
+   "id": 1289466686,
+   "guid": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "All F1 2027 race start times in full",
+   "summary": "The 2027 Formula 1 season start times have been unveiled as the series gears up for its first-ever season with 10 sprint races. Having already revealed its 2027 calendar, which features a return of Portugal and Turkey as Barcelona and the Netherlands drop off, F1 and its governing body the FIA have now finalised the start times of every on-track session in the new year.",
+   "link": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T12:22:49.000Z"
+  },
+  {
+   "id": 843717319,
+   "guid": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
+   "summary": "Max Verstappen and Gianpiero Lambiase closed out 11 seasons together with a storybook victory at the 2026 Abu Dhabi Grand Prix, yet minutes before lights out at Yas Marina, Red Bull’s pitwall mastermind feared they had botched the finale.",
+   "link": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T11:49:42.000Z"
+  },
+  {
+   "id": 2127030805,
+   "guid": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton: Abu Dhabi GP shows we, Ferrari drivers, can race cleanly",
+   "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest.",
+   "link": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T09:55:07.000Z"
+  },
   {
    "id": 3184867690,
    "guid": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -186,62 +242,6 @@
    "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract.",
    "link": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-07T10:05:45.000Z"
-  },
-  {
-   "id": 1419669363,
-   "guid": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Who slept worst last night: Lawrence Stroll",
-   "summary": "2026 was the sixth season for the modern-day Aston Martin Formula 1 team – and, with just seven championship points, all scored by Fernando Alonso, its least successful yet.",
-   "link": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T09:45:08.000Z"
-  },
-  {
-   "id": 614963150,
-   "guid": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Who slept best last night: Gianpiero Lambiase",
-   "summary": "\"What a beautiful fairytale mate,\" GP said moments after Max Verstappen crossed the finish line in Abu Dhabi. His voice broke a little as he continued. \"You have just summed up the last 11 years. Thank you very much my friend.\" Maybe it was another glitch in Red Bull's radio system. Maybe he just had a lump in his throat.",
-   "link": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T09:36:54.000Z"
-  },
-  {
-   "id": 2698214654,
-   "guid": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
-   "summary": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules.",
-   "link": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T23:53:18.000Z"
-  },
-  {
-   "id": 4120923594,
-   "guid": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-   "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race.",
-   "link": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T20:23:19.000Z"
-  },
-  {
-   "id": 469819040,
-   "guid": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-   "summary": "After an autumn defined by frayed tempers and carbon fibre clashes, Ferrari closed out 2026 on far calmer terms.",
-   "link": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T20:15:32.000Z"
-  },
-  {
-   "id": 1447559250,
-   "guid": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-   "summary": "While Formula 1 2026's biggest prizes had already been handed out, the Abu Dhabi Grand Prix finale delivered perhaps Yas Marina's finest edition yet to send off a gruelling 23-race campaign with one last bang.",
-   "link": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T19:04:46.000Z"
-  },
-  {
-   "id": 4243659110,
-   "guid": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
-   "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.",
-   "link": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T17:50:53.000Z"
   }
  ]
 }
