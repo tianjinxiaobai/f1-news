@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-08T18:20:04.929Z",
+ "updated_at": "2026-12-09T04:46:16.443Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3184867690,
+   "guid": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
+   "summary": "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc. By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very different.",
+   "link": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T00:47:29.000Z"
+  },
+  {
+   "id": 309163432,
+   "guid": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
+   "summary": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of new C5 softs, he rejoined sixth on the road - 9.8 seconds behind one-stopping leader Oscar Piastri, according to AWS Track Pulse data cited on Formula 1’s F1 Nation podcast.",
+   "link": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T00:38:20.000Z"
+  },
   {
    "id": 3955194889,
    "guid": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -226,22 +242,6 @@
    "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull.",
    "link": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-06T17:50:53.000Z"
-  },
-  {
-   "id": 3067449367,
-   "guid": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
-   "summary": "The Formula 1 Abu Dhabi Grand Prix did not turn out like anything Isack Hadjar had envisaged. The Frenchman capped a highly successful debut season at Red Bull with his first pole position on Saturday, but was unable to convert it into victory a day later.",
-   "link": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T16:56:34.000Z"
-  },
-  {
-   "id": 618602864,
-   "guid": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Kim Kardashian gets behind wheel of Lewis Hamilton's Ferrari ahead of Abu Dhabi GP",
-   "summary": "Reality television star and Lewis Hamilton's partner Kim Kardashian had the privilege of sitting in the seven-time Formula 1 champion's Ferrari ahead of the season-ending Abu Dhabi Grand Prix.",
-   "link": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-06T16:30:04.000Z"
   }
  ]
 }
