@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-09T20:53:13.991Z",
+ "updated_at": "2026-12-10T10:22:49.520Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2846624398,
+   "guid": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
+   "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.",
+   "link": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-10T09:05:23.000Z"
+  },
+  {
+   "id": 3348698864,
+   "guid": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
+   "summary": "Oscar Piastri kept his composure in front of the post-race microphones at Yas Marina, but untelevised team radio from Sunday’s Abu Dhabi Grand Prix paints a far tenser picture inside the cockpit.",
+   "link": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-10T00:36:29.000Z"
+  },
+  {
+   "id": 1764227162,
+   "guid": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
+   "summary": "The Häkkinen surname is heading back to grand prix weekends in McLaren colours. On Tuesday, 8 December, McLaren Racing announced that Ella Häkkinen will contest the 2027 F1 Academy season in a Rodin Motorsport-run entry backed by Ecolab, pairing her seven-round F1 support schedule with a preparatory campaign in the Formula Winter Series.",
+   "link": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-10T00:31:08.000Z"
+  },
+  {
+   "id": 1454257971,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
+   "summary": "Lewis Hamilton kept his post-race media tone measured at Yas Marina, but untelevised team radio from Sunday’s 2026 Abu Dhabi Grand Prix reveals just how sharply Ferrari’s strategy timing stung inside the cockpit.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-10T00:26:42.000Z"
+  },
+  {
+   "id": 3978624249,
+   "guid": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "\"Stop telling me useless shit\": Oscar Piastri's Abu Dhabi radio exchanges revealed",
+   "summary": "With his second place in last weekend's Abu Dhabi Grand Prix, Oscar Piastri equalled his best result of the 2026 Formula 1 season, having also finished second in Japan. However, nerves were fraying at times on his way to that result, as McLaren's team radio exchanges reveal. Initially, everything sounded harmonious between Piastri and his race engineer Tom Stallard.",
+   "link": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-09T23:00:04.000Z"
+  },
   {
    "id": 411434950,
    "guid": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -202,46 +242,6 @@
    "summary": "When George Russell won March’s Australian Grand Prix from pole to lead a Mercedes 1–2 in Melbourne, he looked ready to rule Formula 1’s new era. Eight months later, he finished third in the championship, 148 points behind title winner Kimi Antonelli - and 2016 champion Nico Rosberg refuses to blame bad luck alone.",
    "link": "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-07T14:30:57.000Z"
-  },
-  {
-   "id": 856701919,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
-   "summary": "The Abu Dhabi Grand Prix brought an eventful Formula 1 season to a close. It was a season that began in Bahrain, where several drivers were highly critical of the new technical regulations and Max Verstappen even described the engine formula as \"Formula E on steroids\".",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T12:22:00.000Z"
-  },
-  {
-   "id": 3894153359,
-   "guid": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-   "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer.",
-   "link": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T11:31:35.000Z"
-  },
-  {
-   "id": 4236812717,
-   "guid": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test",
-   "summary": "Williams driver Carlos Sainz say he was surprised to learn to so many of Williams' midfield rivals are sitting out Tuesday's Pirelli tyre test in Abu Dhabi. As is customary, F1's 11 teams are running two cars on Tuesday at the Yas Marina Circuit.",
-   "link": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T11:01:06.000Z"
-  },
-  {
-   "id": 4008058253,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\"",
-   "summary": "Red Bull Formula 1 driver Max Verstappen was praised by fans after his reaction to winning Sunday's Abu Dhabi Grand Prix. Verstappen was visibly emotional after passing Oscar Piastri on the penultimate lap to win the season finale, his last race with race engineer Gianpiero Lambiase, in a week when he also lost his uncle, Johan.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T10:53:02.000Z"
-  },
-  {
-   "id": 1577891713,
-   "guid": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
-   "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract.",
-   "link": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-07T10:05:45.000Z"
   }
  ]
 }
