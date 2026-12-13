@@ -1,8 +1,56 @@
 {
- "updated_at": "2026-12-13T06:24:47.161Z",
+ "updated_at": "2026-12-13T23:45:39.070Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2585521924,
+   "guid": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 run by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi.",
+   "link": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T19:28:59.000Z"
+  },
+  {
+   "id": 2065790544,
+   "guid": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The story behind F1's world championship trophy",
+   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions.",
+   "link": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T16:00:03.000Z"
+  },
+  {
+   "id": 3526114418,
+   "guid": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
+   "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough to leave him fighting his own cockpit as much as his rivals.",
+   "link": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T13:00:01.000Z"
+  },
+  {
+   "id": 1320911205,
+   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
+   "summary": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend. Footage of the Monegasque driver was shared across social media and had already picked up more than 61,000 likes at the time of writing.",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T12:00:02.000Z"
+  },
+  {
+   "id": 1480510454,
+   "guid": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
+   "summary": "McLaren's Lando Norris has swapped helmets with Mercedes' Kimi Antonelli, who succeeded him as Formula 1 world champion in 2026. Norris shared a video and seven photos of the exchange on Instagram on Saturday, under the caption: \"Stole a helmet on the weekend! HAHA!",
+   "link": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T11:45:02.000Z"
+  },
+  {
+   "id": 2700085573,
+   "guid": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
+   "summary": "Lewis Hamilton has explained why he feels “two and a half years younger” to guard against an increased risk of burnout as Formula 1 seasons become continuously more demanding. The championship is currently hosting its longest-ever seasons at 24 rounds across five continents, as a result of its boom in global popularity since Drive to Survive was released in 2019.",
+   "link": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-13T11:00:03.000Z"
+  },
   {
    "id": 2197254094,
    "guid": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -194,54 +242,6 @@
    "summary": "Formula 1's 11 teams will be racing against each other in the 2027 London Marathon on Saturday 24 April to raise money for charity. Under the banner Racing Rivals Running Together, people representing each team, the commercial rights holder and the governing body will tackle the 2027 Double TCS London Marathon.",
    "link": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-10T13:27:41.000Z"
-  },
-  {
-   "id": 1597187253,
-   "guid": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
-   "summary": "The Abu Dhabi Grand Prix broke its own attendance record for the second year last weekend, with organiser Ethara putting the crowd at the Yas Marina Circuit at 205,000 across four days.",
-   "link": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T13:12:29.000Z"
-  },
-  {
-   "id": 973077623,
-   "guid": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
-   "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac driver Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season.",
-   "link": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T13:00:02.000Z"
-  },
-  {
-   "id": 3802614610,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton says his body now rates \"two and a half years younger\" after working on the one part of his routine he has never been good at: sleep. The Ferrari driver, who turns 42 next month, was asked in his media session after the Abu Dhabi Grand Prix how he copes with burnout at the end of a long season. \"Every morning I wake up, I stretch.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T12:54:14.000Z"
-  },
-  {
-   "id": 590732692,
-   "guid": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1’s return to V8 engines in 2030 confirmed",
-   "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month.",
-   "link": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T12:07:43.000Z"
-  },
-  {
-   "id": 691054696,
-   "guid": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Max Verstappen is skipping this week's Daytona test before Rolex 24 debut",
-   "summary": "The No. 03 Verstappen Racing Mercedes-AMG GT3 was unveiled on Wednesday in blue and silver colours styled on Red Bull's drinks cans. While it is due to run at the official two-day IMSA test in the hands of his team-mates, Jules Gounon and Dani Juncadella, Verstappen will be heading into his Rolex 24 debut without taking part in this week's testing.",
-   "link": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T10:42:42.000Z"
-  },
-  {
-   "id": 2846624398,
-   "guid": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
-   "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars.",
-   "link": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-10T09:05:23.000Z"
   }
  ]
 }
