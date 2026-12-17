@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-16T17:12:16.209Z",
+ "updated_at": "2026-12-17T00:02:03.285Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 150362515,
+   "guid": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+   "summary": "Until two days ago, Fred Vasseur was due to be at Ferrari's annual Christmas lunch with the media on Wednesday in his usual role as team principal of the Formula 1 team. His resignation on Monday, however, followed by the team's official statement, swept away that certainty and opened a new chapter.",
+   "link": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-16T17:24:23.000Z"
+  },
   {
    "id": 29962628,
    "guid": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "Standing 167 cm (5'6\") tall - 10 centimetres below the 2026 Formula 1 grid average of 177 cm - Isack Hadjar revealed that when he first climbed into single-seaters, the physical gap in the machinery was extreme enough to leave him fighting his own cockpit as much as his rivals.",
    "link": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-13T13:00:01.000Z"
-  },
-  {
-   "id": 1320911205,
-   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
-   "summary": "Ferrari Formula 1 driver Charles Leclerc has been spotted driving his personalised Ferrari 812 Competizione Aperta around Monte Carlo's Casino Square after the season-ending Abu Dhabi Grand Prix last weekend. Footage of the Monegasque driver was shared across social media and had already picked up more than 61,000 likes at the time of writing.",
-   "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-13T12:00:02.000Z"
   }
  ]
 }
