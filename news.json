@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-17T18:59:40.834Z",
+ "updated_at": "2026-12-17T23:37:29.859Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1827871185,
+   "guid": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+   "summary": "Fred Vasseur’s abrupt 14 December resignation did not just leave Ferrari scrambling for leadership - it raised an uncomfortable question about what sits on Maranello’s drawing boards for 2027.",
+   "link": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-17T19:00:04.000Z"
+  },
   {
    "id": 3987541240,
    "guid": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "After a punishing first year under Formula 1’s 2026 regulations, Oscar Piastri gave McLaren a timely reminder of his ceiling when it mattered most. Speaking to Sky Sports F1 following the Abu Dhabi Grand Prix, team principal Andrea Stella pointed to the Australian’s late-season resurgence as a major positive heading into winter.",
    "link": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-14T18:00:04.000Z"
-  },
-  {
-   "id": 1568181517,
-   "guid": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
-   "summary": "Four-time Formula 1 champion Max Verstappen says he does not yet know how he will retire from the series, but believes he will recognise the moment when it comes. The Red Bull driver was asked in the press conference ahead of the Abu Dhabi Grand Prix whether he would announce his retirement in advance and enjoy a farewell tour, or follow the example of MotoGP legend Marc Marquez.",
-   "link": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-14T16:59:12.000Z"
   }
  ]
 }
