@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-18T12:41:22.435Z",
+ "updated_at": "2026-12-18T18:52:32.999Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2235992422,
+   "guid": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+   "summary": "Having won the Spanish Formula 4 title, Kasper Schormans has become the latest member of Red Bull’s development programme, aimed at bringing young talent into Formula 1. Schormans is the second Dutch member of the Red Bull Junior Team, alongside Rocco Coronel.",
+   "link": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T17:07:59.000Z"
+  },
+  {
+   "id": 315489335,
+   "guid": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+   "summary": "Whoever replaces Fred Vasseur at Ferrari inherits more than a power-unit deficit - they inherit a garage that spent late 2026 tripping over itself.",
+   "link": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T15:00:03.000Z"
+  },
+  {
+   "id": 2090181550,
+   "guid": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+   "summary": "Ferrari introduced five major upgrades during the 2026 Formula 1 season, but perhaps the Scuderia could have done without the last one, according to former team principal Fred Vasseur.",
+   "link": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T14:54:34.000Z"
+  },
+  {
+   "id": 4248656553,
+   "guid": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
+   "summary": "Replacing Formula 1’s sharpest pitwall voice is no small ask, yet Max Verstappen has one firm rule for incoming full-time race engineer Tom Hart ahead of 2027: do not try to be Gianpiero Lambiase.",
+   "link": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T14:00:06.000Z"
+  },
+  {
+   "id": 2257251334,
+   "guid": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
+   "summary": "Formula 1 driver Isack Hadjar took on an off-road challenge against fellow Red Bull Motorsport drivers: Toyota's World Rally Championship driver Takamoto Katsuta, Dakar Rally driver Mattias Ekström and Formula E driver Pepe Marti. While Hadjar won the long jump competition, it was Katsuta who left as its \"four-wheel champion\".",
+   "link": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T13:00:04.000Z"
+  },
   {
    "id": 1732620505,
    "guid": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -202,46 +242,6 @@
    "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix.",
    "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-16T11:04:03.000Z"
-  },
-  {
-   "id": 1503799808,
-   "guid": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Ferrari's deficit in F1 is not just about power",
-   "summary": "According to Lewis Hamilton, Ferrari could have ended the 2026 Formula 1 season with a world championship had its power unit been better, a view shared by several of its rivals. Last summer, Lando Norris even suggested that the Scuderia would “embarrass” the opposition with a more competitive engine.",
-   "link": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-16T09:37:13.000Z"
-  },
-  {
-   "id": 568387780,
-   "guid": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
-   "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur.",
-   "link": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-16T00:40:18.000Z"
-  },
-  {
-   "id": 2023949442,
-   "guid": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
-   "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs.",
-   "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-16T00:30:16.000Z"
-  },
-  {
-   "id": 2132773898,
-   "guid": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
-   "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, joined Cadillac full-time ahead of its 2026 debut campaign as chief racing officer.",
-   "link": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-15T19:46:11.000Z"
-  },
-  {
-   "id": 1937638192,
-   "guid": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "McLaren reveals Gianpiero Lambiase’s start date",
-   "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016.",
-   "link": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-15T16:38:48.000Z"
   }
  ]
 }
