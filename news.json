@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-18T18:52:32.999Z",
+ "updated_at": "2026-12-18T23:41:38.896Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3256957877,
+   "guid": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
+   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42 years ago.",
+   "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T20:00:02.000Z"
+  },
+  {
+   "id": 266435963,
+   "guid": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Cadillac opens factory for F1 2030 V8 engines",
+   "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations.",
+   "link": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-18T19:58:50.000Z"
+  },
   {
    "id": 2235992422,
    "guid": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -226,22 +242,6 @@
    "summary": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad going toe to toe with the works' team. Following a dominant start, Mercedes and Kimi Antonelli wrapped up both world championships with several rounds to spare.",
    "link": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-16T15:00:04.000Z"
-  },
-  {
-   "id": 2472022891,
-   "guid": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
-   "summary": "As Ferrari searches for a permanent successor to Fred Vasseur before the 2027 Formula 1 season, Sky Sports pundit Karun Chandhok sees a clear frontrunner working just across Italy in MotoGP.",
-   "link": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-16T12:53:37.000Z"
-  },
-  {
-   "id": 3094339649,
-   "guid": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
-   "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix.",
-   "link": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-16T11:04:03.000Z"
   }
  ]
 }
