@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-20T23:32:12.491Z",
+ "updated_at": "2026-12-21T05:36:30.717Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1932678890,
+   "guid": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+   "summary": "Former Formula 1 driver Eddie Irvine has argued that Ferrari would struggle to justify making either Lewis Hamilton or Charles Leclerc its lead driver. Hamilton and Leclerc were far more evenly matched in their second season as team-mates. The seven-time champion won in Barcelona in June and Leclerc secured a win at the British Grand Prix a month later.",
+   "link": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-20T23:55:12.000Z"
+  },
   {
    "id": 3430310225,
    "guid": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "Former Ferrari team principal Fred Vasseur has called his time at the Maranello outfit a privilege in his first public words on his departure since the team's official statement on Monday. The Frenchman shared a message on his LinkedIn page on Thursday morning, singling out the fans and partners for special thanks.",
    "link": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-18T11:44:53.000Z"
-  },
-  {
-   "id": 1194318687,
-   "guid": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
-   "summary": "Over more than a decade on Red Bull’s pitwall, Gianpiero Lambiase and Max Verstappen built Formula 1’s sharpest, most unfiltered radio shorthand.",
-   "link": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-18T10:12:07.000Z"
   }
  ]
 }
