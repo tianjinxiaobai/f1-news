@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-22T15:51:33.839Z",
+ "updated_at": "2026-12-22T21:26:44.980Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1867418085,
+   "guid": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+   "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve.",
+   "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-22T17:37:37.000Z"
+  },
   {
    "id": 2122333333,
    "guid": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "Finishing second in the constructors' championship is only one way of reading Ferrari's 2026 Formula 1 season. The Scuderia showed real potential during the middle part of the campaign, which however ended below expectations. Ferrari's form dipped over the final rounds, at a time when team atmosphere was anything but smooth.",
    "link": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-19T09:12:29.000Z"
-  },
-  {
-   "id": 3256957877,
-   "guid": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
-   "summary": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42 years ago.",
-   "link": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-18T20:00:02.000Z"
   }
  ]
 }
