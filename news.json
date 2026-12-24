@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T22:54:20.461Z",
+ "updated_at": "2026-12-24T05:59:59.192Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2113812173,
+   "guid": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+   "summary": "Two-time Formula 1 champion Fernando Alonso could not resist a dig at Lando Norris’s lost world title in F1’s annual drivers’ Secret Santa. The video, filmed during the Abu Dhabi season finale weekend, featured the drivers swapping gifts and trying to guess who had bought them. Norris was handed a padel racket and immediately spotted the joke.",
+   "link": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-23T23:53:00.000Z"
+  },
   {
    "id": 1734778205,
    "guid": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time to get up to speed and prepare their cars as thoroughly as possible for the upcoming campaign.",
    "link": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-20T13:00:03.000Z"
-  },
-  {
-   "id": 744886621,
-   "guid": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
-   "summary": "Eddie Irvine has dismissed the long-held view that Michael Schumacher’s work ethic was what set him apart, insisting his former Ferrari team-mate’s success came down to \"talent\". Schumacher’s reputation for relentless testing and his close bond with the team’s engineers and mechanics became part of the assumed reason behind his dominance over the years.",
-   "link": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-20T12:04:48.000Z"
   }
  ]
 }
