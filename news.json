@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-26T05:50:05.599Z",
+ "updated_at": "2026-12-26T12:59:00.618Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2911337175,
+   "guid": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Williams fails to deliver",
+   "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points. It was certainly not what team boss James Vowles envisioned, having repeatedly stated that this year would be the turning point for Williams in its hunt back to the front.",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-26T12:00:05.000Z"
+  },
+  {
+   "id": 1130227932,
+   "guid": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+   "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than 50%.",
+   "link": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-26T09:30:31.000Z"
+  },
   {
    "id": 2196060032,
    "guid": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -226,22 +242,6 @@
    "summary": "When Marcin Budkowski walked through the doors of Cadillac's new Silverstone headquarters during the summer break, it wasn't a case of finding things to improve.",
    "link": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-22T17:37:37.000Z"
-  },
-  {
-   "id": 2122333333,
-   "guid": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Alpine sets date to reveal new 2027 Gucci livery",
-   "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 'season launch', and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold, green, and red concoction anticipated for the A527 chassis.",
-   "link": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-22T15:11:45.000Z"
-  },
-  {
-   "id": 3029938580,
-   "guid": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
-   "summary": "Among the candidates to succeed Frederic Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the opportunity, as he has reportedly done in the past.",
-   "link": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-22T11:41:12.000Z"
   }
  ]
 }
