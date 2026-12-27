@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-27T05:41:26.337Z",
+ "updated_at": "2026-12-27T13:12:36.120Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3815822204,
+   "guid": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+   "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams.",
+   "link": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-27T11:30:14.000Z"
+  },
+  {
+   "id": 1737815541,
+   "guid": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+   "summary": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner. Appearing on The Red Flags Podcast, the former Haas team principal offered a blunt check on F1’s newly approved engine roadmap: \"People think we go back to the V8s of the old days - no.",
+   "link": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-27T10:00:02.000Z"
+  },
+  {
+   "id": 1151457819,
+   "guid": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The one aspect of F1's rule change that hasn't been as bad as feared",
+   "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’.",
+   "link": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-27T09:44:35.000Z"
+  },
   {
    "id": 3176376964,
    "guid": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -218,30 +242,6 @@
    "summary": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri. On The Red Flags Podcast, Steiner did not hesitate to endorse the Australian leaving McLaren for Audi in 2028, forecasting that \"Audi will be a strong contender in three to five years\". Steiner’s case hinges on Woking’s pecking order.",
    "link": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-23T15:00:03.000Z"
-  },
-  {
-   "id": 377878329,
-   "guid": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
-   "summary": "Jody Scheckter has zero patience for trackside intimidation. On the Road To Success podcast, the 1979 Formula 1 world champion applauded George Russell and Lewis Hamilton for refusing to fold against Max Verstappen, saying the Red Bull star \"pushes everybody around\" and \"just cuts everybody off, more like it was in Formula 3\".",
-   "link": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-23T13:00:02.000Z"
-  },
-  {
-   "id": 2412660589,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-   "summary": "\"I would say it's pretty clear. Look where Mercedes is and where Ferrari is.\" Guenther Steiner needed less than five seconds on The Red Flags Podcast to brand Lewis Hamilton’s switch to Maranello a mistake - even after the seven-time champion turned the tables on Charles Leclerc in 2026. Steiner’s scoreboard argument is hard to dodge.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-23T12:00:02.000Z"
-  },
-  {
-   "id": 1122272228,
-   "guid": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Official 2027 F1 entry list: What's new?",
-   "summary": "Just ahead of the Christmas holidays, motorsport's governing body, the FIA, has published the official entry list for the 2027 Formula 1 season. Although there are no driver changes compared to the 2026 season finale in Abu Dhabi – something that would mark only the second such occurrence in F1 history – there are still several changes worth noting.",
-   "link": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-23T11:42:12.000Z"
   }
  ]
 }
