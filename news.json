@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-27T13:12:36.120Z",
+ "updated_at": "2026-12-27T18:51:54.513Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2093672199,
+   "guid": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+   "summary": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year. The German marque forced itself into making a statement by being the first team to hit the track in January during a shakedown that preceded the behind closed doors test in Barcelona.",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-27T15:00:04.000Z"
+  },
   {
    "id": 3815822204,
    "guid": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -234,14 +242,6 @@
    "summary": "Over a decade and 75 grand prix victories together, Max Verstappen and Gianpiero Lambiase made instant pitwall shorthand look routine.",
    "link": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-23T16:00:02.000Z"
-  },
-  {
-   "id": 3409255435,
-   "guid": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
-   "summary": "Should Nico Hulkenberg step away after 2027, Guenther Steiner already has Audi’s ideal replacement picked out: Oscar Piastri. On The Red Flags Podcast, Steiner did not hesitate to endorse the Australian leaving McLaren for Audi in 2028, forecasting that \"Audi will be a strong contender in three to five years\". Steiner’s case hinges on Woking’s pecking order.",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-23T15:00:03.000Z"
   }
  ]
 }
