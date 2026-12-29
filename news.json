@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-28T18:59:19.313Z",
+ "updated_at": "2026-12-29T02:57:03.037Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 2076449170,
+   "guid": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+   "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.",
+   "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-28T20:25:41.000Z"
+  },
+  {
+   "id": 225417472,
+   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+   "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working. The charity published a report to mark five years since it was launched by the Ferrari driver in 2021.",
+   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-28T19:00:04.000Z"
+  },
   {
    "id": 3912310877,
    "guid": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -28,19 +44,19 @@
    "published_at": "2026-12-28T16:22:06.000Z"
   },
   {
-   "id": 260085556,
-   "guid": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-   "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic.",
-   "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-28T15:00:03.000Z"
-  },
-  {
    "id": 977711077,
    "guid": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
    "summary": "Watching Bologna-born Kimi Antonelli deliver Italy’s first Formula 1 drivers’ championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red - has left plenty of fans asking how Maranello let a generational local talent slip through its fingers.",
    "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-28T15:00:03.000Z"
+  },
+  {
+   "id": 260085556,
+   "guid": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
+   "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic.",
+   "link": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-28T15:00:03.000Z"
   },
   {
@@ -226,22 +242,6 @@
    "summary": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings. Opening Sky Sports F1’s Season Review Podcast, the former F1 racer revealed he had flipped his number one pick after letting the season finale sink in - demoting newly crowned world champion Kimi Antonelli behind Max Verstappen.",
    "link": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-24T16:00:02.000Z"
-  },
-  {
-   "id": 3779486033,
-   "guid": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-   "summary": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari’s new team principal. The Maranello outfit is searching for a replacement for Fred Vasseur, who resigned on 14 December, with CEO Benedetto Vigna in charge on an interim basis.",
-   "link": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-24T14:00:02.000Z"
-  },
-  {
-   "id": 1116496384,
-   "guid": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
-   "summary": "Isack Hadjar was “outstanding” in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun Chandhok. The Frenchman stepped up to the Milton Keynes outfit for 2026 after an impressive rookie season in the sister team, Racing Bulls.",
-   "link": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-24T13:30:02.000Z"
   }
  ]
 }
