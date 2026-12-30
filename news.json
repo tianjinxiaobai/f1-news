@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-30T02:40:54.689Z",
+ "updated_at": "2026-12-30T11:51:40.515Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 3537529736,
+   "guid": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+   "summary": "Seven-time Formula 1 champion Michael Schumacher’s Bugatti EB110 Super Sport is set to go under the hammer in Paris, with an estimate of €7-8 million. The 1994 car, which is in Giallo Bugatti yellow with a dark blue interior, will be offered by RM Sotheby’s at its Paris sale on 3 February, held at the Louvre Palace.",
+   "link": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-30T11:47:50.000Z"
+  },
+  {
+   "id": 1435930674,
+   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
+   "summary": "Ferrari Formula 1 driver Charles Leclerc appears to have added a family SUV to a garage better known for Ferraris, less than two months after becoming a father. Photos posted on Instagram show the Monegasque with a silver Range Rover, which the account says is a new car for Leclerc and his wife Alexandra. “Charles and Alexandra spotted this morning with Bianca in their new car!",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-30T11:18:08.000Z"
+  },
+  {
+   "id": 2028073261,
+   "guid": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
+   "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example. The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car.",
+   "link": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2026-12-30T09:09:04.000Z"
+  },
   {
    "id": 881090653,
    "guid": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -218,30 +242,6 @@
    "summary": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season managerial prize.",
    "link": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-26T20:00:04.000Z"
-  },
-  {
-   "id": 3269880427,
-   "guid": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
-   "summary": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1 Show Season Review Podcast, Karun Chandhok pinpointed exactly where McLaren’s intra-team battle broke open.",
-   "link": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-26T17:48:12.000Z"
-  },
-  {
-   "id": 951120915,
-   "guid": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
-   "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as Red Bull’s Renault engine lacked power and, early on, reliability.",
-   "link": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-26T13:00:03.000Z"
-  },
-  {
-   "id": 2911337175,
-   "guid": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "F1 2026 recap: Williams fails to deliver",
-   "summary": "Williams was an unfortunate case of ‘over promising but under delivering’ in the 2026 Formula 1 season, as the squad slumped to ninth in the championship with just 16 points. It was certainly not what team boss James Vowles envisioned, having repeatedly stated that this year would be the turning point for Williams in its hunt back to the front.",
-   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-26T12:00:05.000Z"
   }
  ]
 }
