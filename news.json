@@ -1,8 +1,32 @@
 {
- "updated_at": "2027-01-01T06:49:59.186Z",
+ "updated_at": "2027-01-01T16:40:04.428Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 1487786689,
+   "guid": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2027 regulations: The key rule changes explained",
+   "summary": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and technical regulations are primarily affected. But there are also some new rules away from the racetrack. The F1 regulations are divided into six areas.",
+   "link": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2027-01-01T14:52:08.000Z"
+  },
+  {
+   "id": 2813798658,
+   "guid": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+   "summary": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive, not a lot of fun to be honest,” he said in Bahrain. “I would say the right word is management. It’s not very Formula 1-like.",
+   "link": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2027-01-01T11:01:40.000Z"
+  },
+  {
+   "id": 3585833054,
+   "guid": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+   "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Motorsport.com – the eventual outcome proved to be considerably more positive, including for F1 as a whole.",
+   "link": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2027-01-01T09:08:35.000Z"
+  },
   {
    "id": 1014246899,
    "guid": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -218,30 +242,6 @@
    "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031.",
    "link": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-28T20:25:41.000Z"
-  },
-  {
-   "id": 225417472,
-   "guid": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-   "summary": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship to start measuring whether its efforts are working. The charity published a report to mark five years since it was launched by the Ferrari driver in 2021.",
-   "link": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-28T19:00:04.000Z"
-  },
-  {
-   "id": 3912310877,
-   "guid": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-   "summary": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to Sky Sports F1 lead commentator David Croft. Mekies replaced Christian Horner in July 2025, and his first full campaign coincided with Red Bull’s debut as an engine manufacturer, in partnership with Ford.",
-   "link": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-28T18:00:03.000Z"
-  },
-  {
-   "id": 2457268245,
-   "guid": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
-   "summary": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position. In a video posted by Red Bull, the pair looked back on their 2026 season together, taking turns to give one-word clues or drawings for moments from the year while the other tried to guess them.",
-   "link": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-28T17:00:05.000Z"
   }
  ]
 }
