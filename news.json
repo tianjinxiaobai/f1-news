@@ -1,8 +1,24 @@
 {
- "updated_at": "2027-01-01T23:34:55.041Z",
+ "updated_at": "2027-01-02T06:06:27.254Z",
  "source": "motorsport",
  "count": 30,
  "items": [
+  {
+   "id": 715027982,
+   "guid": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+   "summary": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former Ferrari Driver Academy director Massimo Rivola - who led the Scuderia’s junior programme from 2016 through 2018 after seven seasons as sporting director - explained how deeply Bianchi’s legacy shaped Ferrari’s modern era.",
+   "link": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2027-01-02T03:00:03.000Z"
+  },
+  {
+   "id": 3865620103,
+   "guid": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+   "summary": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton, Charles Leclerc is drawing a clear line between fierce internal competition and the badge on both cars.",
+   "link": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "published_at": "2027-01-02T01:00:02.000Z"
+  },
   {
    "id": 2491461414,
    "guid": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
@@ -226,22 +242,6 @@
    "summary": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain.",
    "link": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "published_at": "2026-12-29T12:39:40.000Z"
-  },
-  {
-   "id": 1518750049,
-   "guid": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
-   "summary": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in GP2 in 2008, the Brazilian tested for Honda at Barcelona at the end of that year, and was in the running for a race seat alongside Jenson Button for 2009.",
-   "link": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-29T12:08:31.000Z"
-  },
-  {
-   "id": 50440834,
-   "guid": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-   "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patrick Head built from humble beginnings became one of the most successful outfits in F1.",
-   "link": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "published_at": "2026-12-29T11:54:39.000Z"
   }
  ]
 }
